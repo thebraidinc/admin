@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sand text-ink font-body antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid #2B3A55;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-sand-deep rounded-card shadow-sm;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-card bg-indigo text-sand px-4 py-2.5 text-sm font-medium hover:bg-indigo-deep transition-colors disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-card border border-indigo text-indigo px-4 py-2.5 text-sm font-medium hover:bg-sand-deep transition-colors disabled:opacity-50;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center rounded-card bg-clay text-white px-4 py-2.5 text-sm font-medium hover:opacity-90 transition-opacity disabled:opacity-50;
+  }
+  .input {
+    @apply w-full rounded-card border border-sand-deep bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink/40 focus:border-indigo transition-colors;
+  }
+  .label {
+    @apply block text-xs font-medium text-ink/60 mb-1;
+  }
+}
